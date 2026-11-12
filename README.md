@@ -1,4 +1,4 @@
-# TP IA Generative
+﻿# TP IA Generative
 
 Ce dépôt est organisé par parties afin de faciliter le rendu du travail.
 
@@ -7,4 +7,5 @@ Ce dépôt est organisé par parties afin de faciliter le rendu du travail.
 - `partie_3_architecture_transformer/` : RNN, LSTM, Transformer, GPT et BERT.
 - `partie_4_prompt_engineering_sentiment/` : analyse de sentiment avec prompt engineering.
 - `partie_5_prompt_engineering_bases/` : bases du prompt engineering.
-- `partie_6_rag_pdf_chatbot/` : chatbot RAG avec notebook et application Streamlit.
+- `partie_6_rag_pdf_chatbot/` : chatbot RAG avec notebooks et application Streamlit.
+- `partie_7_rag_multimodal_agentique/` : RAG multimodal et agentique.
