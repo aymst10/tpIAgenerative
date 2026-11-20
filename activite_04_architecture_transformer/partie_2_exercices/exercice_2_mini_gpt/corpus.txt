@@ -1,0 +1,9 @@
+Le Transformer lit toute la sequence en une fois. Il compare chaque position aux autres grace a l attention.
+Une requete cherche une information. Une cle se propose a la comparaison. Une valeur porte le contenu a combiner.
+GPT lit seulement le passe. Le masque causal interdit de regarder les caracteres futurs.
+La temperature rend la generation plus variee quand elle augmente, et plus stable quand elle diminue.
+Un reseau recurrent avance pas a pas. Le LSTM ajoute une memoire longue pour garder une information utile.
+Ce petit corpus sert a entrainer un mini GPT caractere par caractere. Chaque position apprend le caractere suivant.
+Bonjour, le modele commence par une amorce puis ajoute un caractere, puis recommence.
+L attention multi tete regarde plusieurs relations en parallele. Le bloc ajoute ensuite un reseau feed forward.
+Si le masque disparait, le modele triche en lisant la reponse dans le futur et n apprend plus a predire.
