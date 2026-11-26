@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agentic_rag": "./agentic_rag.py:graph"
+  },
+  "env": "../../.env"
+}

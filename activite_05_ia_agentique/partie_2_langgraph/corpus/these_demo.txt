@@ -1,0 +1,5 @@
+Titre : Orchestration multi-agents pour le service après-vente. Auteur : Amina El Fassi. Directrice de thèse : Leila Bennani.
+
+Le jury comprend Hassan Benali et Yassine Amrani. La thèse décrit un orchestrateur qui envoie chaque demande à un seul agent spécialiste, puis reprend la main pour terminer.
+
+Le résumé explique comment un outil documentaire et un outil de garantie coopèrent sans répondre tous les deux à la même question.

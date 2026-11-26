@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+.env
+
+# Index et caches locaux
+partie_9_langgraph/chroma_rag/
+partie_11_synthese_sav/.tmp*
