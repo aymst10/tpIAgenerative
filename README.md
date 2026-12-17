@@ -42,4 +42,10 @@ Les clés d'API se mettent dans `.env`, à partir de `.env.example`. Elles ne so
 - `activite_05_ia_agentique/partie_3_mcp/` : serveur MCP sur le port 24000 et agent client.
 - `activite_05_ia_agentique/partie_4_synthese_sav/` : orchestrateur documentation ou garantie.
 
+## Activité 6 — Fine-tuning LoRA
+
+- `activite_06_finetuning_classification/etape_1_evaluation/` : Qwen2.5-1.5B-Instruct évalué sur `validation.jsonl`.
+- `activite_06_finetuning_classification/etape_2_finetuning/` : adaptateur LoRA, rechargement, comparaison, puis fusion.
+- `activite_06_finetuning_classification/donnees/` : `train.jsonl` et `validation.jsonl`.
+
 Les données MNIST sont dans `data/MNIST`. Ouvrez le notebook d'une partie puis exécutez ses cellules. Le dossier du notebook doit être le répertoire de travail, pour que `from regression import ...` trouve le fichier Python voisin.

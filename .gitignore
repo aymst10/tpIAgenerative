@@ -13,3 +13,6 @@ wheels/
 # Index et caches locaux
 partie_9_langgraph/chroma_rag/
 partie_11_synthese_sav/.tmp*
+
+# Poids du fine-tuning
+activite_06_finetuning_classification/sorties/
