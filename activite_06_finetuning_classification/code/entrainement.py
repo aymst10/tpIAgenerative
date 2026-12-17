@@ -97,6 +97,28 @@ def entrainer(epochs: int | None = None):
     return entraineur, tokenizer
 
 
+def afficher_courbes(entraineur) -> None:
+    """Trace la loss d'entraînement et la loss de validation."""
+    import matplotlib.pyplot as plt
+
+    logs = entraineur.state.log_history
+    train_pts = [(h["epoch"], h["loss"]) for h in logs if "loss" in h and "eval_loss" not in h]
+    eval_pts = [(h["epoch"], h["eval_loss"]) for h in logs if "eval_loss" in h]
+    print("--- Loss de validation par epoch ---")
+    for ep, perte in eval_pts:
+        print(f"epoch {ep:.0f} : eval_loss = {perte:.4f}")
+    plt.figure(figsize=(7, 4))
+    if train_pts:
+        plt.plot(*zip(*train_pts), label="entraînement")
+    if eval_pts:
+        plt.plot(*zip(*eval_pts), marker="o", label="validation")
+    plt.xlabel("epoch")
+    plt.ylabel("loss")
+    plt.legend()
+    plt.tight_layout()
+    plt.show()
+
+
 def sauvegarder(entraineur, tokenizer) -> None:
     ADAPTATEUR.mkdir(parents=True, exist_ok=True)
     entraineur.save_model(str(ADAPTATEUR))
